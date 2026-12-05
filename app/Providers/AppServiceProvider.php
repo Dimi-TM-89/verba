@@ -24,6 +24,16 @@ class AppServiceProvider extends ServiceProvider
     public function boot(): void
     {
         $this->configureDefaults();
+
+        // Mailpit = local fake mail server (SMTP on port 1025, see MAIL_* in .env).
+        // By registering it as a dev command, `php artisan dev` starts it together with
+        // the Vite dev server, so every mail Verba sends (contact form, password reset)
+        // is caught in Mailpit's inbox instead of going to a real address.
+        // Only in the 'local' environment: on a real server (e.g. Combell) a real mail
+        // server is used and Mailpit must not run.
+        if ($this->app->environment('local')) {
+            \Illuminate\Foundation\DevCommands::register('mailpit', 'mailpit')->blue();
+        }
     }
 
     /**
