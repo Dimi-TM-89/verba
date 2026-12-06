@@ -9,6 +9,8 @@ use Illuminate\Database\Seeder;
  * Course: "Database seeders" > UserSeeder.
  * updateOrCreate() looks the user up by e-mail first, so running the seeder twice
  * never creates duplicates. The password is hashed automatically by the 'hashed' cast.
+ * markEmailAsVerified(): email_verified_at is not fillable, and the dashboard and
+ * settings pages use the 'verified' middleware, so seeded accounts are marked as verified.
  */
 class UserSeeder extends Seeder
 {
@@ -21,7 +23,7 @@ class UserSeeder extends Seeder
         ];
 
         foreach ($users as $user) {
-            User::updateOrCreate(['email' => $user['email']], $user);
+            User::updateOrCreate(['email' => $user['email']], $user)->markEmailAsVerified();
         }
 
         // 30 extra pupils, every 6th one is deactivated (to test the ActiveUser middleware and the admin filters)
@@ -33,7 +35,7 @@ class UserSeeder extends Seeder
                     'password' => "leerling$i",
                     'active' => ($i % 6 !== 0),
                 ]
-            );
+            )->markEmailAsVerified();
         }
     }
 }
