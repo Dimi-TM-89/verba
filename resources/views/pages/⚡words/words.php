@@ -1,5 +1,6 @@
 <?php
 
+use App\Concerns\WithNotifications;
 use App\Models\Caput;
 use App\Models\Word;
 use Illuminate\Database\Eloquent\Collection;
@@ -21,6 +22,8 @@ new class extends Component
 {
     // Pagination: WithPagination adds the page number to the URL and gives us resetPage()
     use WithPagination;
+    // Toasts and confirmation modals (course: "Notification Components")
+    use WithNotifications;
 
     public int $perPage = 12;
 
@@ -45,7 +48,11 @@ new class extends Component
      */
     public function addToPracticeSet(Word $word): void
     {
-        $this->js("alert('De oefenset komt binnenkort!')");
+        // Placeholder until Part 2: a toast instead of a real action.
+        // The toast shows HTML (x-html), so we escape the word with e() to be safe.
+        $this->toastInfo('<b>'.e($word->latin).'</b> kan straks in je oefenset. Die functie komt binnenkort!', [
+            'heading' => 'Oefenset',
+        ]);
     }
 
     // Detail section: remember the clicked word and open the Flux modal by its name

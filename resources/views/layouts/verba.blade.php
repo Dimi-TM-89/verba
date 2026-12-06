@@ -56,6 +56,8 @@
 {{-- Info section (only visible on your own computer: APP_ENV=local) --}}
 @include('layouts.verba.info')
 
+{{-- Toasts + confirmation modal (course: "Notification Components"). Must come BEFORE @fluxScripts! --}}
+<x-itf.notifications/>
 @fluxScripts
 @stack('scripts')
 </body>
