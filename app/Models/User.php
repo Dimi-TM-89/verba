@@ -7,6 +7,7 @@ use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
 use Illuminate\Database\Eloquent\Attributes\Hidden;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
+use Illuminate\Database\Eloquent\Relations\HasMany;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 use Illuminate\Support\Carbon;
@@ -27,13 +28,23 @@ use Laravel\Fortify\TwoFactorAuthenticatable;
  * @property string|null $remember_token
  * @property Carbon|null $created_at
  * @property Carbon|null $updated_at
+ * @property bool $active
+ * @property bool $admin
  */
-#[Fillable(['name', 'email', 'password'])]
+// Course: "Eloquent models: part 1" > mass assignment: active and admin added to the whitelist.
+// Pupils can never set them through a public form: only our (admin) Livewire components fill them.
+#[Fillable(['name', 'email', 'password', 'active', 'admin'])]
 #[Hidden(['password', 'two_factor_secret', 'two_factor_recovery_codes', 'remember_token'])]
 class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
 {
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable, PasskeyAuthenticatable, TwoFactorAuthenticatable;
+
+    // One user (pupil) has many quiz attempts (1:N)
+    public function attempts(): HasMany
+    {
+        return $this->hasMany(Attempt::class);
+    }
 
     /**
      * Get the attributes that should be cast.
@@ -44,7 +55,9 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
     {
         return [
             'email_verified_at' => 'datetime',
-            'password' => 'hashed',
+            'password' => 'hashed',   // hashed automatically on save, no Hash::make() needed
+            'active' => 'boolean',    // DB stores 0/1 -> PHP false/true
+            'admin' => 'boolean',
         ];
     }
 
