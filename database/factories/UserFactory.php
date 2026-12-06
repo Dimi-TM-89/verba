@@ -33,6 +33,10 @@ class UserFactory extends Factory
             'two_factor_secret' => null,
             'two_factor_recovery_codes' => null,
             'two_factor_confirmed_at' => null,
+            // Verba columns: set them explicitly, because the database defaults are not
+            // loaded into a freshly created model (the ActiveUser middleware reads 'active')
+            'active' => true,
+            'admin' => false,
         ];
     }
 
