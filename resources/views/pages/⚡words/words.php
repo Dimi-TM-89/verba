@@ -20,10 +20,11 @@ use Livewire\WithPagination;
  */
 new class extends Component
 {
-    // Pagination: WithPagination adds the page number to the URL and gives us resetPage()
-    use WithPagination;
     // Toasts and confirmation modals (course: "Notification Components")
     use WithNotifications;
+
+    // Pagination: WithPagination adds the page number to the URL and gives us resetPage()
+    use WithPagination;
 
     public int $perPage = 12;
 
@@ -37,8 +38,10 @@ new class extends Component
      */
     #[Url(as: 'q', except: '')]
     public string $filter = '';
+
     #[Url(except: '%')]
     public string $caput = '%';
+
     #[Url(as: 'soort', except: '%')]
     public string $partOfSpeech = '%';
 
@@ -98,9 +101,9 @@ new class extends Component
             ->inActiveCaput()                                   // scope: hide words of inactive capita
             ->searchLatinOrDutch($this->filter)                 // scope: search Latin (with/without length marks) or Dutch
             ->when($this->caput !== '%')                        // apply the next where ONLY when a caput is selected
-                ->where('caput_id', $this->caput)
+            ->where('caput_id', $this->caput)
             ->when($this->partOfSpeech !== '%')
-                ->where('part_of_speech', $this->partOfSpeech)
+            ->where('part_of_speech', $this->partOfSpeech)
             ->orderBy('caput_id')->orderBy('id')                // the order of the book
             ->paginate($this->perPage);
     }

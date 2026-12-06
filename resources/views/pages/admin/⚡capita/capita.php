@@ -18,11 +18,12 @@ use Livewire\WithPagination;
  */
 new class extends Component
 {
-    use WithPagination;
     use WithNotifications;
+    use WithPagination;
 
     // Sorting (course: "Order the table by clicking column headers")
     public string $sortColumn = 'number';
+
     public string $sortDirection = 'asc';
 
     // Pagination exercise: number of rows per page, chosen in the table header
@@ -36,6 +37,7 @@ new class extends Component
      */
     #[Validate('required|integer|min:1|max:99|unique:capita,number', as: 'caputnummer')]
     public string $newNumber = '';
+
     #[Validate('nullable|max:50', as: 'titel')]
     public string $newTitle = '';
 
@@ -45,6 +47,7 @@ new class extends Component
      * pupils know "caput 3"). A wrong number = delete (only possible without words) and create again.
      */
     public ?int $editingCaputId = null;
+
     #[Validate('nullable|max:50', as: 'titel')]
     public string $editingTitle = '';
 
@@ -104,6 +107,7 @@ new class extends Component
         // Nothing changed: just leave edit mode (no query, no validation error)
         if ($this->editingTitle === ($caput->title ?? '')) {
             $this->resetValues();
+
             return;
         }
 
@@ -140,6 +144,7 @@ new class extends Component
     {
         if ($caput->words()->exists()) {
             $this->toastError("<b>Caput {$caput->number}</b> bevat nog woorden en kan niet verwijderd worden");
+
             return;
         }
 

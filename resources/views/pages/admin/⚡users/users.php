@@ -24,20 +24,23 @@ use Livewire\WithPagination;
  */
 new class extends Component
 {
-    use WithPagination;
     use WithNotifications;
+    use WithPagination;
 
     public UserForm $form;
 
     #[Url(as: 'q', except: '')]
     public string $filter = '';
+
     // all | active | inactive | admin
     #[Url(except: 'all')]
     public string $status = 'all';
+
     #[Url(except: 10)]
     public int $perPage = 10;
 
     public string $sortColumn = 'name';
+
     public string $sortDirection = 'asc';
 
     /*
@@ -66,8 +69,10 @@ new class extends Component
     {
         if ($user->id === auth()->id()) {
             $this->toastError('Je kan je eigen account hier niet aanpassen of verwijderen');
+
             return true;
         }
+
         return false;
     }
 
@@ -128,6 +133,7 @@ new class extends Component
         }
         if ($user->attempts()->exists()) {
             $this->toastError('<b>'.e($user->name).'</b> heeft quizresultaten en kan niet verwijderd worden. Deactiveer het account.');
+
             return;
         }
 

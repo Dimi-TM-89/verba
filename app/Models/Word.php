@@ -18,8 +18,8 @@ use Illuminate\Support\Str;
  * Course: "Eloquent models: part 1 + 2"
  */
 #[Fillable(['caput_id', 'latin', 'middle_column', 'gender', 'part_of_speech', 'dutch'])]
-#[Hidden(['caput'])]                                    // hide the raw relation in toArray()/JSON ...
-#[Appends(['caput_number', 'part_of_speech_label'])]    // ... and show these computed attributes instead
+#[Hidden(['caput'])] // hide the raw relation in toArray()/JSON ...
+#[Appends(['caput_number', 'part_of_speech_label'])] // ... and show these computed attributes instead
 class Word extends Model
 {
     /*

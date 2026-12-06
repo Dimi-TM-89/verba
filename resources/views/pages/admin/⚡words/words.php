@@ -20,8 +20,8 @@ use Livewire\WithPagination;
  */
 new class extends Component
 {
-    use WithPagination;
     use WithNotifications;
+    use WithPagination;
 
     // The Form Object: Livewire creates the instance, the view binds with wire:model="form.latin"
     public WordForm $form;
@@ -29,15 +29,19 @@ new class extends Component
     // Filters and pagination, kept in the URL (bookmarkable). except: = default value -> left out of the URL
     #[Url(as: 'q', except: '')]
     public string $filter = '';
+
     #[Url(except: '%')]
     public string $caput = '%';
+
     #[Url(as: 'soort', except: '%')]
     public string $partOfSpeech = '%';
+
     #[Url(except: 10)]
     public int $perPage = 10;
 
     // Sorting (same resort() pattern as the capita page)
     public string $sortColumn = 'caput_id';
+
     public string $sortDirection = 'asc';
 
     public function resort(string $column): void
