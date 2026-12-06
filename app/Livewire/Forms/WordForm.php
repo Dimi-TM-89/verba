@@ -49,6 +49,7 @@ class WordForm extends Form
      *   -> ignoring the row with this id (otherwise an update would clash with itself).
      * When creating, $this->id is null, so no row is ignored.
      */
+    /** @return array<string, string> */
     public function rules(): array
     {
         return [

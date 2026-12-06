@@ -40,7 +40,11 @@ class User extends Authenticatable implements MustVerifyEmail, PasskeyUser
     /** @use HasFactory<UserFactory> */
     use HasFactory, Notifiable, PasskeyAuthenticatable, TwoFactorAuthenticatable;
 
-    // One user (pupil) has many quiz attempts (1:N)
+    /**
+     * One user (pupil) has many quiz attempts (1:N)
+     *
+     * @return HasMany<Attempt, $this>
+     */
     public function attempts(): HasMany
     {
         return $this->hasMany(Attempt::class);

@@ -22,13 +22,27 @@ use Illuminate\Support\Facades\Storage;
  *   We only use #[Fillable] in Verba (one mass assignment strategy for all models).
  * - #[Appends(['cover'])]: the computed "cover" attribute is added to toArray()/JSON
  *   (handy in the Livewire log).
+ *
+ * The @property lines describe the database columns for the IDE and for PHPStan (static code check in CI).
+ *
+ * @property int $id
+ * @property int $number
+ * @property string|null $title
+ * @property bool $active
+ * @property-read string $cover
+ * @property-read int|null $words_count
  */
 #[Table('capita')]
 #[Fillable(['number', 'title', 'active'])]
 #[Appends(['cover'])]
 class Caput extends Model
 {
-    // One caput has many words (1:N). Eloquent derives the foreign key "caput_id" from the model name.
+    /**
+     * One caput has many words (1:N). Eloquent derives the foreign key "caput_id" from the model name.
+     * <Word, $this> = generic types for PHPStan: "a HasMany of Word models, declared on this model".
+     *
+     * @return HasMany<Word, $this>
+     */
     public function words(): HasMany
     {
         return $this->hasMany(Word::class);
@@ -37,6 +51,7 @@ class Caput extends Model
     // Accessor (course: "Eloquent models: part 2" > cover).
     // No cover column in the database: the file name is derived from the number.
     // Falls back to covers/no-cover.png when the file does not exist on the public disk.
+    /** @return Attribute<string, never> */
     protected function cover(): Attribute
     {
         return Attribute::get(function () {
@@ -50,6 +65,7 @@ class Caput extends Model
 
     // Local query scope (course: "Eloquent models: part 2" > #[Scope]).
     // Usage: Caput::query()->active()->get()  -> only the capita that pupils may see
+    /** @param Builder<Caput> $query */
     #[Scope]
     protected function active(Builder $query): void
     {

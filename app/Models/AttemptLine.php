@@ -18,12 +18,17 @@ use Illuminate\Database\Eloquent\Relations\BelongsTo;
 ])]
 class AttemptLine extends Model
 {
+    /** @return BelongsTo<Attempt, $this> */
     public function attempt(): BelongsTo
     {
         return $this->belongsTo(Attempt::class);
     }
 
-    // word_id can be NULL (word deleted later): the copied text in this line is still there
+    /**
+     * word_id can be NULL (word deleted later): the copied text in this line is still there
+     *
+     * @return BelongsTo<Word, $this>
+     */
     public function word(): BelongsTo
     {
         return $this->belongsTo(Word::class);

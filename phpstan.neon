@@ -11,3 +11,10 @@ parameters:
         - routes/
 
     level: 7
+
+    ignoreErrors:
+        # The WithNotifications trait is only used in the Livewire page components
+        # (resources/views/pages/**, anonymous classes), which are not in the paths above.
+        -
+            identifier: trait.unused
+            path: app/Concerns/WithNotifications.php

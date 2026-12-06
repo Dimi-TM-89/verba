@@ -14,13 +14,22 @@ use Illuminate\Database\Eloquent\Relations\HasMany;
 #[Fillable(['user_id', 'type', 'score', 'total', 'xp'])]
 class Attempt extends Model
 {
-    // An attempt belongs to one user
+    /**
+     * An attempt belongs to one user.
+     * (The @return line with <User, $this> is only for PHPStan/Larastan, the static code check in CI.)
+     *
+     * @return BelongsTo<User, $this>
+     */
     public function user(): BelongsTo
     {
         return $this->belongsTo(User::class)->withDefault();
     }
 
-    // An attempt has many lines (one per word)
+    /**
+     * An attempt has many lines (one per word)
+     *
+     * @return HasMany<AttemptLine, $this>
+     */
     public function lines(): HasMany
     {
         return $this->hasMany(AttemptLine::class);

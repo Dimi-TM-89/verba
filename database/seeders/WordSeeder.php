@@ -44,7 +44,8 @@ class WordSeeder extends Seeder
             }
 
             // file(): read the file into an array of lines (course: PHP 8 > arrays/functions)
-            foreach (file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) as $line) {
+            // (?: [] = when file() fails and returns false, loop over an empty array instead)
+            foreach (file($file, FILE_IGNORE_NEW_LINES | FILE_SKIP_EMPTY_LINES) ?: [] as $line) {
                 // explode() splits a line on "|"; array_pad() fills missing columns with ''
                 [$latin, $middle, $gender, $dutch, $type] = array_pad(array_map('trim', explode('|', $line)), 5, '');
 

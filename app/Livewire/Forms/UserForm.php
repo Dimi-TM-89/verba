@@ -42,6 +42,7 @@ class UserForm extends Form
      * Course: "Fix the unique validation rule". The e-mail address must be unique over all users,
      * except for the user we are editing (unique:users,email,{id}).
      */
+    /** @return array<string, string> */
     public function rules(): array
     {
         return [
