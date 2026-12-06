@@ -1,5 +1,7 @@
 <?php
 
+use App\Http\Middleware\ActiveUser;
+use App\Http\Middleware\Admin;
 use Illuminate\Support\Facades\Route;
 
 /*
@@ -21,8 +23,21 @@ Route::view('/', 'home')->name('home');
 Route::livewire('woorden', 'pages::words')->name('words');
 Route::view('contact', 'contact')->name('contact');
 
-// Starter kit dashboard: only for logged-in users with a verified e-mail address
-Route::middleware(['auth', 'verified'])->group(function () {
+/*
+| Teacher (admin) section. Course: "Middleware".
+| Every request passes a pipeline of three checkpoints, in this order:
+|   1. 'auth'            -> is someone logged in? (built-in, otherwise redirect to login)
+|   2. ActiveUser::class -> is the account active? (own middleware, app/Http/Middleware)
+|   3. Admin::class      -> is the user a teacher (admin = true)? (own middleware)
+| prefix('admin') puts /admin/ in front of every URI, name('admin.') puts
+| 'admin.' in front of every route name (e.g. route('admin.capita')).
+*/
+Route::middleware(['auth', ActiveUser::class, Admin::class])->prefix('admin')->name('admin.')->group(function () {
+    Route::redirect('/', '/admin/capita');
+});
+
+// Starter kit dashboard: only for logged-in, active users with a verified e-mail address
+Route::middleware(['auth', 'verified', ActiveUser::class])->group(function () {
     Route::view('dashboard', 'dashboard')->name('dashboard');
 });
 
