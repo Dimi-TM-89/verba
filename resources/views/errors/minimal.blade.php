@@ -17,7 +17,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title') - Verba</title>
     @include('layouts.verba.favicons')
-    @vite(['resources/css/app.css', 'resources/js/app.js'])
+    {{-- Only the CSS: app.js registers Alpine components, but an error page has no Livewire/Alpine
+         (no @fluxScripts), so loading it here would only give an "Alpine is not defined" console error. --}}
+    @vite(['resources/css/app.css'])
     @fluxAppearance
 </head>
 <body class="antialiased bg-white dark:bg-zinc-900">
