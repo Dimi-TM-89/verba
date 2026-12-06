@@ -1,6 +1,8 @@
-{{-- Contact page (course: "Basic Routing & Views").
-     Route::view('contact', 'contact') looks for resources/views/contact.blade.php. --}}
-<h1>Contact</h1>
+{{-- Contact page, using the layout's named slots for the title and the meta description. --}}
+<x-layouts::verba>
+    <x-slot:title>Contact</x-slot:title>
+    <x-slot:description>Neem contact op met Verba</x-slot:description>
 
-<p>Verba</p>
-<p><a href="mailto:info@verba.test">info@verba.test</a></p>
+    <p>Verba</p>
+    <p><a href="mailto:info@verba.test" class="underline">info@verba.test</a></p>
+</x-layouts::verba>
