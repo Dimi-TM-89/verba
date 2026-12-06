@@ -36,6 +36,7 @@ Route::middleware(['auth', ActiveUser::class, Admin::class])->prefix('admin')->n
     Route::redirect('/', '/admin/capita');
     Route::livewire('capita', 'pages::admin.capita')->name('capita');
     Route::livewire('woorden', 'pages::admin.words')->name('words');
+    Route::livewire('gebruikers', 'pages::admin.users')->name('users');
 });
 
 // Starter kit dashboard: only for logged-in, active users with a verified e-mail address
