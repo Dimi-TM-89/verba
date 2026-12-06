@@ -27,7 +27,7 @@ use Illuminate\Support\Str;
  * @property string|null $gender
  * @property string $part_of_speech
  * @property string $dutch
- * @property-read int|null $caput_number
+ * @property-read int $caput_number
  * @property-read string $part_of_speech_label
  */
 #[Fillable(['caput_id', 'latin', 'middle_column', 'gender', 'part_of_speech', 'dutch'])]
@@ -70,10 +70,10 @@ class Word extends Model
     }
 
     // Appended attribute: $word->caput_number instead of $word->caput->number
-    /** @return Attribute<int|null, never> */
+    /** @return Attribute<int, never> */
     protected function caputNumber(): Attribute
     {
-        return Attribute::get(fn (): ?int => $this->caput->number);
+        return Attribute::get(fn (): int => $this->caput->number);
     }
 
     // Appended attribute: the Dutch label of the part of speech ('verb' -> 'Werkwoord')
@@ -89,7 +89,7 @@ class Word extends Model
      * (vīnum -> vinum). That way a pupil who types "vinum" in the search box still finds "vīnum".
      * Returning an array from set() fills several columns at once. (Str::ascii() is a Laravel string helper.)
      */
-    /** @return Attribute<never, array<string, string>> */
+    /** @return Attribute<string, array<string, string>> */
     protected function latin(): Attribute
     {
         return Attribute::make(
@@ -101,7 +101,7 @@ class Word extends Model
     }
 
     // Mutator: always store the gender in lowercase, and an empty string as NULL
-    /** @return Attribute<never, string|null> */
+    /** @return Attribute<string|null, string|null> */
     protected function gender(): Attribute
     {
         return Attribute::make(
