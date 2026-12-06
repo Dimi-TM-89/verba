@@ -1,0 +1,98 @@
+nūntius|nūntiī|m|de bode; het bericht|zn
+sapientia|sapientiae|v|de wijsheid|zn
+unda|undae|v|de golf|zn
+bellum|bellī|o|de oorlog|zn
+amor|amōr-is|m|de liefde|zn
+auctor|auctōr-is|m|de dader|zn
+frater|frātr-is|m|de broer|zn
+ignis|ign-is|m|het vuur|zn
+Iuppiter|Iov-is|m|Jupiter|zn
+mons|mont-is|m|de berg|zn
+lūx|lūc-is|v|het licht|zn
+soror|sorōr-is|v|de zus|zn
+Venus|Vener-is|v|Venus|zn
+nōmen|nōmin-is|o|de naam|zn
+scelus|sceler-is|o|de misdaad|zn
+adiuvāre|adiuvō||helpen|ww
+cūrāre|cūrō||zorgen voor|ww
+mōnstrāre|mōnstrō||wijzen|ww
+alius|alia, aliud||(een) andere|bn
+cēterī|~ae, ~a||de overige|bn
+sīcut|voegwoord||zoals|ov
+amāre|amor||houden van; beminnen|fam
+clāmāre|clāmor||roepen|fam
+labōrāre|labor||werken; lijden|fam
+dolēre|dolor||lijden; betreuren|fam
+timēre|timor||vrezen|fam
+altus|altitūdō||hoog; diep|fam
+magnus|magnitūdō||groot; belangrijk|fam
+multī|multitūdō||veel|fam
+sōlus|sōlitūdō||alleen; eenzaam|fam
+umbra|umbrae|v|de schaduw; de schim|zn
+clārus|~a, ~um||helder; beroemd|bn
+aedificāre|aedificō||bouwen|ww
+eius|||zijn; haar|vnw
+eōrum, eārum|||hun|vnw
+meus|~a, ~um||mijn|vnw
+tuus|~a, ~um||jouw|vnw
+suus|~a, ~um||zijn; haar; hun (eigen)|vnw
+gladius|gladiī|m|het zwaard|zn
+hasta|hastae|v|de lans|zn
+sagitta|sagittae|v|de pijl|zn
+parvus|~a, ~um||klein|bn
+ita|bijwoord||zo|ov
+tamen|bijwoord||toch|ov
+itaque|voegwoord||daarom; en zo|ov
+cīvis|cīv-is|m|de burger|zn
+comes|comit-is|m|de kameraad|zn
+lapis|lapid-is|m|de steen|zn
+mors|mort-is|v|de dood|zn
+prīmus|~a, ~um||eerste; de eerste van|tw
+capere|capiō||(in)nemen|ww
+accipere|accipiō||ontvangen; vernemen|ww
+incipere|incipiō||beginnen|ww
+cupere|cupiō||verlangen; (graag) willen|ww
+facere|faciō||maken; doen|ww
+interficere|interficiō||doden|ww
+fugere|fugiō||(ont)vluchten|ww
+iacere|iaciō||werpen|ww
+abicere|abiciō||wegwerpen; neerwerpen|ww
+rapere|rapiō||grijpen; roven|ww
+corripere|corripiō||vastgrijpen; meesleuren|ww
+ēripere|ēripiō||wegrukken|ww
+-spicere|-spiciō||kijken|ww
+adspicere|adspiciō||aankijken|ww
+cōnspicere|cōnspiciō||bekijken; bemerken|ww
+respicere|respiciō||omkijken; rekening houden met|ww
+satis|bijwoord||genoeg; nogal|ov
+statim|bijwoord||dadelijk|ov
+arma|armōrum|o|de wapens|zn
+castra|castrōrum|o|het kamp|zn
+parentēs|parent-um|m|de ouders|zn
+fierī|fīō||worden; gebeuren; gemaakt worden|ww
+īre|eō||gaan|ww
+abīre|abeō||weggaan|ww
+adīre|adeō||gaan naar; bezoeken|ww
+exīre|exeō||buitengaan; eindigen|ww
+inīre|ineō||binnengaan; beginnen|ww
+praeterīre|praetereō||voorbijgaan|ww
+redīre|redeō||terugkeren|ww
+trānsīre|trānseō||oversteken|ww
+silva|silvae|v|het bos|zn
+vīta|vītae|v|het leven|zn
+leō|leōn-is|m|de leeuw|zn
+pars|part-is|v|het deel; de kant|zn
+necāre|necō||vermoorden|ww
+pugnāre|pugnō||vechten|ww
+tacēre|taceō||zwijgen|ww
+tenēre|teneō||(vast)houden|ww
+quārē?|bijwoord||waarom?|ov
+anteā|bijwoord||vroeger|ov
+cottīdiē|bijwoord||dagelijks|ov
+crās|bijwoord||morgen|ov
+herī|bijwoord||gisteren|ov
+hodiē|bijwoord||vandaag|ov
+māne|bijwoord||'s morgens|ov
+posteā|bijwoord||later|ov
+posterō diē|||de volgende dag|ov
+quōdam diē|||op een dag|ov

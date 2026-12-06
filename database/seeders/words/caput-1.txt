@@ -1,0 +1,131 @@
+amicus|amīcī|m|de vriend|zn
+deus|deī|m|de god|zn
+dominus|dominī|m|de meester|zn
+equus|equī|m|het paard|zn
+filius|fīliī|m|de zoon|zn
+servus|servī|m|de slaaf|zn
+aqua|aquae|v|het water|zn
+familia|familiae|v|het gezin (het personeel)|zn
+via|viae|v|de weg|zn
+monumentum|monumentī|o|het monument (het aandenken)|zn
+templum|templī|o|de tempel|zn
+vīnum|vīnī|o|de wijn|zn
+pater|patr-is|m|de vader|zn
+senex|sen-is|m|de oude man|zn
+virgo|virgin-is|v|de maagd (het meisje)|zn
+vox|vōc-is|v|de stem (het woord)|zn
+flūmen|flūmin-is|o|de rivier|zn
+sidus|sīder-is|o|de ster (het sterrenbeeld)|zn
+fēmina|fēminae|v|de vrouw|zn
+canis|can-is|m|de hond|zn
+iuvenis|iuven-is|m|de jongeman|zn
+mercator|mercātōr-is|m|de handelaar|zn
+miles|mīlit-is|m|de soldaat|zn
+senator|senātōr-is|m|de senator|zn
+nox|noct-is|v|de nacht|zn
+caput|capit-is|o|het hoofd; het hoofdstuk|zn
+est|||(hij, zij, het, er) is|ww
+sunt|||(zij, er) zijn|ww
+ibi|bijwoord||daar|ov
+saepe|bijwoord||dikwijls|ov
+aut|voegwoord||of|ov
+et|voegwoord||en; ook|ov
+-que|voegwoord||en|ov
+sed|voegwoord||maar|ov
+avus|avī|m|de grootvader|zn
+rosa|rosae|v|de roos|zn
+dōnum|dōnī|o|het geschenk|zn
+dux|duc-is|m|de leider|zn
+mater|mātr-is|v|de moeder|zn
+corpus|corpor-is|o|het lichaam|zn
+iam|bijwoord||al; dadelijk|ov
+interdum|bijwoord||soms|ov
+quoque|bijwoord||ook|ov
+enim|voegwoord||want|ov
+cūria|cūriae|v|de curia (het Romeinse senaatsgebouw)|zn
+fābula|fābulae|v|het verhaal; het toneelstuk|zn
+lūna|lūnae|v|de maan|zn
+forum|forī|o|het forum (het Romeinse marktplein)|zn
+iūdex|iūdic-is|m|de rechter|zn
+onus|oner-is|o|de last|zn
+tempus|tempor-is|o|de tijd; het moment|zn
+non|ontkenning||niet|ov
+semper|bijwoord||altijd|ov
+statua|statuae|v|het standbeeld|zn
+eques|equit-is|m|de ruiter; de ridder|zn
+labōrāre|labōrō||werken; lijden|ww
+appārēre|appāreō||verschijnen; blijken|ww
+dormīre|dormiō||slapen|ww
+domī|bijwoord||thuis|ov
+etiam|bijwoord||ook; zelfs|ov
+nōndum|bijwoord||nog niet|ov
+non iam|bijwoord||niet meer|ov
+nunc|bijwoord||nu|ov
+theātrum|theātrī|o|het theater|zn
+mulier|mulier-is|v|de vrouw|zn
+uxor|uxōr-is|v|de echtgenote|zn
+cōgitāre|cōgitō||(na)denken|ww
+dare|dō||geven|ww
+narrāre|narrō||vertellen|ww
+properāre|properō||zich haasten|ww
+rogāre|rogō||vragen|ww
+spectāre|spectō||(be)kijken; op het oog hebben|ww
+stare|stō||staan; blijven staan|ww
+gaudēre|gaudeō||blij zijn|ww
+habēre|habeō||hebben; beschouwen als|ww
+respondēre|respondeō||antwoorden|ww
+sedēre|sedeō||zitten|ww
+vidēre|videō||zien|ww
+aperīre|aperiō||openen; onthullen|ww|Hij onthult het geheim.
+venīre|veniō||komen|ww
+esse|sum||zijn; bestaan|ww
+cūr?|bijwoord||waarom?|ov
+domum|bijwoord||naar huis|ov
+ideō|bijwoord||daarom|ov
+intereā|bijwoord||intussen|ov
+pecūnia|pecūniae|v|het geld|zn
+aedificium|aedificiī|o|het gebouw|zn
+spectāculum|spectāculī|o|het schouwspel|zn
+finis|fin-is|m|de grens; het einde; het doel|zn
+iter|itiner-is|o|de reis; de weg|zn
+laetus|~a, ~um||vrolijk|bn
+latus|~a, ~um||breed; uitgestrekt|bn
+longus|~a, ~um||lang|bn
+magnus|~a, ~um||groot; belangrijk|bn
+optimus|~a, ~um||beste; zeer goed|bn
+timidus|~a, ~um||bang|bn
+clāmāre|clāmō||roepen|ww
+invenire|inveniō||vinden; ontdekken|ww
+tum / tunc|bijwoord||op dat moment|ov
+dum|voegwoord||terwijl|ov
+amāre|amō||beminnen; houden van|ww
+monēre|moneō||waarschuwen|ww
+audīre|audiō||horen; luisteren naar|ww
+altus|~a, ~um||hoog; diep|bn
+magnificus|~a, ~um||prachtig|bn
+multi|~ae, ~a||veel|bn
+novus|~a, ~um||nieuw|bn
+Rōmānus|~a, ~um||Romeins|bn
+subitō|bijwoord||plotseling|ov
+antīquus|~a, ~um||oud|bn
+malus|~a, ~um||slecht|bn
+tōtus|~a, ~um||geheel|bn
+nam|voegwoord||want|ov
+quod|voegwoord||omdat|ov
+bonus|~a, ~um||goed|bn
+īrātus|~a, ~um||woedend|bn
+stultus|~a, ~um||dwaas|bn
+bene|bijwoord||goed|ov
+ūnus|~a, ~um||één; enig|tw
+duo|~ae, ~o||twee|tw
+trēs|~, tria, trium||drie|tw
+quattuor|||vier|tw
+quinque|||vijf|tw
+sex|||zes|tw
+septem|||zeven|tw
+octō|||acht|tw
+novem|||negen|tw
+decem|||tien|tw
+centum|||honderd|tw
+mille|||duizend|tw
+... milia|mīl-ium|o|... duizend|tw
