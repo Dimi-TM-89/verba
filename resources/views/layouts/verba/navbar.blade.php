@@ -27,7 +27,7 @@
     @if (auth()->user()->admin)
         <flux:separator variant="subtle"/>
         <flux:sidebar.group expandable heading="Leerkracht">
-            <flux:sidebar.item href="#">Capita</flux:sidebar.item>
+            <flux:sidebar.item href="{{ route('admin.capita') }}">Capita</flux:sidebar.item>
             <flux:sidebar.item href="#">Woorden</flux:sidebar.item>
             <flux:sidebar.item href="#">Gebruikers</flux:sidebar.item>
             <flux:sidebar.item href="#">Resultaten</flux:sidebar.item>
