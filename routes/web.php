@@ -17,6 +17,8 @@ use Illuminate\Support\Facades\Route;
 
 // Public pages (no login needed)
 Route::view('/', 'home')->name('home');
+// Route::livewire(): a full-page Livewire component (course: "Shop: master section")
+Route::livewire('woorden', 'pages::words')->name('words');
 Route::view('contact', 'contact')->name('contact');
 
 // Starter kit dashboard: only for logged-in users with a verified e-mail address

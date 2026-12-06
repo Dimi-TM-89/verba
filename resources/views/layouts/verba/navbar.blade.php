@@ -13,6 +13,7 @@
 {{-- visible for everyone --}}
 <flux:sidebar.nav variant="outline">
     <flux:sidebar.item icon="home" href="{{ route('home') }}">Home</flux:sidebar.item>
+    <flux:sidebar.item icon="book-open" href="{{ route('words') }}">Woordenlijst</flux:sidebar.item>
     <flux:sidebar.item icon="envelope" href="{{ route('contact') }}">Contact</flux:sidebar.item>
 </flux:sidebar.nav>
 

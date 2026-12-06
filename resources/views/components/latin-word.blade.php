@@ -29,9 +29,10 @@
 @endphp
 
 <span {{ $attributes->merge(['class' => 'inline-flex flex-wrap items-baseline gap-x-2']) }}>
-    {{-- lang="la" tells browsers/screen readers that this text is Latin --}}
-    <span lang="la" class="font-serif font-semibold {{ $latinSize }} text-zinc-900 dark:text-white">{{ $word->latin }}</span>
+    {{-- No lang="la" on purpose: EB Garamond then switches to its classical Latin letter forms
+         and prints "amicus" as "amicvs", which confuses young learners. --}}
+    <span class="font-serif font-semibold {{ $latinSize }} text-zinc-900 dark:text-white">{{ $word->latin }}</span>
     @if($middle && $word->middle_column)
-        <span lang="la" class="font-serif italic text-zinc-500 dark:text-zinc-400">{{ $word->middle_column }}</span>
+        <span class="font-serif italic text-zinc-500 dark:text-zinc-400">{{ $word->middle_column }}</span>
     @endif
 </span>
