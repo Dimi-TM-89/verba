@@ -3,6 +3,7 @@
 namespace App\Providers;
 
 use Carbon\CarbonImmutable;
+use Illuminate\Foundation\DevCommands;
 use Illuminate\Support\Facades\Date;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\ServiceProvider;
@@ -32,7 +33,7 @@ class AppServiceProvider extends ServiceProvider
         // Only in the 'local' environment: on a real server (e.g. Combell) a real mail
         // server is used and Mailpit must not run.
         if ($this->app->environment('local')) {
-            \Illuminate\Foundation\DevCommands::register('mailpit', 'mailpit')->blue();
+            DevCommands::register('mailpit', 'mailpit')->blue();
         }
     }
 

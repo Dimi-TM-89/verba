@@ -1,0 +1,85 @@
+mūrus|mūrī|m|de muur|zn
+cūra|cūrae|v|de zorg|zn
+tergum|tergī|o|de rug|zn
+princeps|prīncip-is|m|de voornaamste; de keizer|zn
+appellāre|appellō||aanspreken; noemen|ww
+interrogāre|interrogō||(onder)vragen|ww
+intrāre|intrō||binnengaan|ww
+ōrnāre|ōrnō||versieren; in orde brengen|ww
+dēbēre|dēbeō||moeten; verschuldigd zijn|ww|Ik ben jou veel geld verschuldigd.
+inquit|||zegt hij, zij|ww
+iterum|bijwoord||opnieuw|ov
+sic|bijwoord||zo|ov
+autem|voegwoord||maar|ov
+-ne?|vraagpartikel||(wordt niet vertaald)|ov
+abesse|absum||afwezig zijn; verwijderd zijn|ww
+adesse|adsum||aanwezig zijn; helpen|ww
+superesse|supersum||overblijven|ww
+posse|possum||kunnen|ww
+calidus|~a, ~um||warm|bn
+certus|~a, ~um||zeker|bn
+dignus|~a, ~um||waardig; passend|bn
+fessus|~a, ~um||vermoeid|bn
+frīgidus|~a, ~um||koud; koel|bn
+Graecus|~a, ~um||Grieks|bn
+grātus|~a, ~um||dankbaar; aangenaam|bn
+iūcundus|~a, ~um||aangenaam|bn
+iūstus|~a, ~um||rechtvaardig|bn
+sānus|~a, ~um||gezond|bn
+dolere|doleō||lijden; betreuren|ww
+annus|annī|m|het jaar|zn
+hortus|hortī|m|de tuin|zn
+taurus|taurī|m|de stier|zn
+insula|īnsulae|v|het eiland|zn
+rēgia|rēgiae|v|het paleis|zn
+caelum|caelī|o|de hemel|zn
+monstrum|mōnstrī|o|het wonder; het monster|zn
+periculum|perīculī|o|het gevaar|zn
+homo|homin-is|m|de mens|zn
+rēx|rēg-is|m|de koning|zn
+urbs|urb-is|v|de stad|zn
+exspectāre|exspectō||opwachten; verwachten|ww
+habitāre|habitō||wonen|ww
+parāre|parō||klaarmaken; verwerven|ww
+postulāre|postulō||eisen|ww
+servāre|servō||bewaren; redden|ww
+vocāre|vocō||roepen; noemen|ww
+manēre|maneō||blijven|ww
+possidēre|possideō||bezitten; beheersen|ww
+rīdēre|rīdeō||(uit)lachen|ww
+reperīre|reperiō||vinden; te weten komen|ww
+scīre|sciō||weten|ww
+nescīre|nesciō||niet weten|ww
+nēmō|onbepaald vnw.|m|niemand|vnw
+nihil|onbepaald vnw.|o|niets|vnw
+maximē|bijwoord||zeer; het meest|ov
+si|voegwoord||als|ov
+ecce!|tussenwerpsel||kijk!|ov
+capillus|capillī|m|het haar|zn
+porta|portae|v|de poort|zn
+provincia|prōvinciae|v|de provincie|zn
+terra|terrae|v|de aarde; het land|zn
+fōns|fōnt-is|m|de bron|zn
+pēs|ped-is|m|de voet (als lengtemaat: 30 cm)|zn
+vigilāre|vigilō||waken|ww
+terrēre|terreō||bang maken|ww
+timēre|timeō||vrezen; bang zijn|ww
+prīmum|bijwoord||eerst; voor het eerst|ov
+deinde|bijwoord||daarna|ov
+dēnique|bijwoord||ten slotte|ov
+numquam|bijwoord||nooit|ov
+tandem|bijwoord||(uit)eindelijk|ov
+at|voegwoord||maar|ov
+cum|voegwoord||toen; wanneer|ov
+sōlus|~a, ~um||alleen; eenzaam|bn
+superbus|~a, ~um||trots; prachtig|bn
+ego|persoonlijk vnw.||ik|vnw
+tū|persoonlijk vnw.||jij|vnw
+is, ea, id|persoonlijk vnw.||hij, zij, het|vnw
+nōs|persoonlijk vnw.||wij|vnw
+vōs|persoonlijk vnw.||jullie|vnw
+ii, eae, ea|persoonlijk vnw.||zij|vnw
+magis|bijwoord||meer|ov
+tantum|bijwoord||zoveel; alleen maar|ov
+nōnne?|vraagpartikel||toch wel?|ov
+num?|vraagpartikel||toch niet?|ov

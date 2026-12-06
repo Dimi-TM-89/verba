@@ -19,6 +19,8 @@ beforeEach(function () {
     ]);
 });
 
+// Verba's UI is Dutch (APP_LOCALE=nl), so the texts are checked through __(): the test
+// then looks for the translated text, whatever the locale is.
 test('security settings page can be rendered', function () {
     $user = User::factory()->create();
 
@@ -28,10 +30,10 @@ test('security settings page can be rendered', function () {
 
     $response->assertOk();
 
-    $response->assertSee('Passkeys');
-    $response->assertSee('No passkeys yet');
-    $response->assertSee('Two-factor authentication');
-    $response->assertSee('Enable 2FA');
+    $response->assertSee(__('Passkeys'));
+    $response->assertSee(__('No passkeys yet'));
+    $response->assertSee(__('Two-factor authentication'));
+    $response->assertSee(__('Enable 2FA'));
 });
 
 test('security settings page requires password confirmation when enabled', function () {
@@ -52,10 +54,10 @@ test('security settings page renders without two factor when feature is disabled
         ->withSession(['auth.password_confirmed_at' => time()])
         ->get(route('security.edit'))
         ->assertOk()
-        ->assertSee('Update password')
-        ->assertDontSee('Manage your passkeys for passwordless sign-in')
-        ->assertDontSee('Add a passkey to sign in without a password')
-        ->assertDontSee('Two-factor authentication');
+        ->assertSee(__('Update password'))
+        ->assertDontSee(__('Manage your passkeys for passwordless sign-in'))
+        ->assertDontSee(__('Add a passkey to sign in without a password'))
+        ->assertDontSee(__('Two-factor authentication'));
 });
 
 test('two factor authentication disabled when confirmation abandoned between requests', function () {

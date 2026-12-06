@@ -13,8 +13,14 @@ return new class extends Migration
     {
         Schema::create('users', function (Blueprint $table) {
             $table->id();
-            $table->string('name');
-            $table->string('email')->unique();
+            // Course: "Database migrations" > users table
+            // collation('nocase'): SQLite compares 'Anna' and 'anna' as equal (search + unique e-mail)
+            $table->string('name')->collation('nocase');
+            $table->string('email')->collation('nocase')->unique();
+            // active = false: the teacher deactivated this account (checked by the ActiveUser middleware)
+            $table->boolean('active')->default(true);
+            // admin = true: this user is a teacher (checked by the Admin middleware)
+            $table->boolean('admin')->default(false);
             $table->timestamp('email_verified_at')->nullable();
             $table->string('password');
             $table->rememberToken();
